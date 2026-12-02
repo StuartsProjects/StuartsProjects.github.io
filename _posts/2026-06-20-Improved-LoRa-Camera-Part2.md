@@ -274,6 +274,15 @@ Camera with Low Current LoRa Permanent Listening.
 
 Connecting the Receiver to an Android device.
 
+Handheld Seeed XIAO based receiver, a handheld device for downloading images and displaying snapshots of images, see below for working prototype;
+
+<br>
+<p align="center">
+  <img width="350"  src="/images/021226_1.jpg">
+</p>
+<br>
+
+
 <br>
 
 ### Stuart Robinson 
